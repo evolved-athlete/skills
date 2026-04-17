@@ -17,6 +17,12 @@
       "description": "Alex Hormozi business strategy frameworks for offer creation, lead gen, sales, and scaling.",
       "source": "./plugins/hormozi",
       "category": "productivity"
+    },
+    {
+      "name": "ladder",
+      "description": "Personal growth companion — turns intentions into externally-bound commitments, tracks progress with honest data, and refuses to let rationalizations go unchallenged.",
+      "source": "./plugins/ladder",
+      "category": "productivity"
     }
   ]
 }
