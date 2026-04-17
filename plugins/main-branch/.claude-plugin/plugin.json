@@ -1,0 +1,9 @@
+{
+  "name": "main-branch",
+  "version": "1.0.0",
+  "description": "AI-native business operating system. Run Claude from your project root, invoke skills to research, decide, create ads, write VSLs, build organic content, and more — all grounded in your own reference files.",
+  "author": {
+    "name": "Main Branch"
+  },
+  "keywords": ["business", "marketing", "content", "ads", "research"]
+}

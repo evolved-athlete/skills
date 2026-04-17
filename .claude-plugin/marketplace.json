@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "evolved-athlete",
+  "description": "Evolved Athlete Claude Code plugins",
+  "owner": {
+    "name": "evolved-athlete"
+  },
+  "plugins": [
+    {
+      "name": "main-branch",
+      "description": "AI-native business operating system. Research, decide, create ads, write VSLs, build organic content — all grounded in your own reference files.",
+      "source": "./plugins/main-branch",
+      "category": "productivity"
+    },
+    {
+      "name": "hormozi",
+      "description": "Alex Hormozi business strategy frameworks for offer creation, lead gen, sales, and scaling.",
+      "source": "./plugins/hormozi",
+      "category": "productivity"
+    }
+  ]
+}
